@@ -1,0 +1,9 @@
+ESTUFA IoT — integração Google Sheets
+1. Extraia o ZIP e abra index.html no navegador ou no Live Server.
+2. O link da planilha já está configurado em app.js. A consulta lê Página1, colunas A:E: data, temperatura, luminosidade, umidade, LED.
+3. Para a consulta direta funcionar, a planilha precisa permitir leitura por qualquer pessoa com o link. Só habilite isso se todas as informações puderem ser compartilhadas publicamente. Se não puder, use uma integração autenticada em vez desta versão.
+4. O site consulta a cada 5 segundos; o Google pode aplicar cache e o ESP32 tem seu próprio intervalo de envio.
+5. Não é necessário alterar o Apps Script existente. O site somente lê, não controla o LED.
+6. Se a consulta falhar, o painel mostra a cópia anterior do Excel ou os últimos dados sincronizados, identificados pelo aviso.
+7. Limites de exemplo: temperatura 20–28 °C, umidade 70–85%; ajuste em app.js conforme o projeto.
+8. A conexão real depende das permissões da planilha; não foi testada com a conta Google do proprietário.
